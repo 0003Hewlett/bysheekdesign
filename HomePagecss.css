@@ -1,0 +1,173 @@
+
+/*-----HEADER------*/
+
+#companyname {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#companyname section:first-child {
+    font-size: 42px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#companyname section:last-child {
+    font-size: 25px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#address {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    text-align: right;
+    font-size: 14px;
+}
+.header{
+    display: grid;
+    grid-template-columns: 150px 1fr 275px;
+    align-items: start;
+    gap: 15px;
+    min-height: 215px;
+}
+
+.header img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.company-title{
+    text-align: center;
+    padding-top: 5px;
+}
+
+.company-title h1{
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+    white-space: nowrap;
+    margin-bottom: 18px;
+}
+
+.company-title h2{
+    font-size: 30px;
+    font-style: italic;
+}
+
+.contact-info{
+    text-align: center;
+    font-size: 31px;
+    line-height: 1.45;
+    padding-top: 15px;
+}
+
+.contact-info h3{
+    font-size: 31px;
+    margin-bottom: 0;
+}
+
+.contact-info p{
+    font-size: 31px;
+}
+
+h4,h3,h2,h1{
+	color: black;
+    text-align: center;
+    font-size: 35px;
+}
+
+#Services {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column;
+    column-gap: 350px;
+    row-gap: 10px;
+    font-size: 18px;
+}
+
+#testimonials {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.testimonial-left,
+.testimonial-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 50%;
+}
+
+.testimonial-left {
+    text-align: left;
+}
+
+.testimonial-right {
+    text-align: right;
+    flex-direction:row-reverse;
+}
+
+.testimonial-left img,
+.testimonial-right img {
+    width: 200px;
+    height: 180px;
+    flex-shrink: 0;
+}
+
+.testimonial-left p,
+.testimonial-right p {
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.5;
+    color: black;
+}
+
+#coverage\ area {
+    text-align: center;
+}
+
+/* Changing the background color of the page */
+body{
+	background-color: greenyellow;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Changing paragraph text color */
+p{
+	color: white;
+}
+
+footer {
+    text-align: right;
+    margin-top: 180px;
+    margin-right: 150px;
+    padding-bottom: 50px;
+}
+
+#AboutUs {
+    display: inline-block;
+    text-align: right;
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+
+
+
+
