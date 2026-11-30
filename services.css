@@ -1,0 +1,219 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #000;
+
+    background: linear-gradient(
+        to bottom,
+        #d0f438,
+        #85e647,
+        #36d85b
+    );
+
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 15px;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.5);
+    border-radius: 5px;
+}
+
+/* INTRO SECTION */
+
+.intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.intro h2 {
+    font-size: 34px;
+}
+
+.intro p {
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* SERVICES GRID */
+
+.services {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.service-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.about h2 {
+    font-size: 28px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* CALL TO ACTION */
+
+.call-to-action {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.call-to-action h2 {
+    font-size: 30px;
+}
+
+.call-to-action p {
+    font-size: 18px;
+}
+
+/* CONTACT BUTTON */
+
+.contact-button {
+    display: inline-block;
+    background: #42c957;
+    color: black;
+
+    padding: 14px 30px;
+    margin-top: 15px;
+
+    border: 2px solid black;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    background: #a8ed38;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        font-size: 16px;
+        margin: 5px;
+    }
+
+    .intro h2 {
+        font-size: 28px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .service-card h3 {
+        font-size: 21px;
+    }
+
+    .about h2 {
+        font-size: 24px;
+    }
+}

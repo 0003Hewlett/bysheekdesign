@@ -1,0 +1,141 @@
+
+/* GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #000;
+
+    background: linear-gradient(
+        to bottom,
+        #d0f438,
+        #85e647,
+        #36d85b
+    );
+
+    min-height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* COMPANY NAME */
+.company-name {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* TAGLINE */
+.tagline {
+    font-size: 30px;
+    margin: 35px 0;
+    font-weight: bold;
+}
+
+/* CONTACT FORM BOX */
+.contact-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 550px;
+    margin: 25px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-box h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+/* FORM FIELDS */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #8bc34a;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* INPUT FOCUS */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #36b84a;
+}
+
+/* SUBMIT BUTTON */
+button {
+    background: #42c957;
+    color: black;
+    padding: 14px 30px;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #a8ed38;
+}
+
+/* BUSINESS INFORMATION */
+.business-info {
+    margin-top: 35px;
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 500px) {
+
+    .company-name {
+        font-size: 29px;
+    }
+
+    .tagline {
+        font-size: 24px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+}
