@@ -189,8 +189,8 @@ nav a {
 nav {
 	margin-left: 70px;
 }
-nav a:hover {
-    background-color: #0056b3;
+nav a: hover {
+    background-color: darkblue;
 	color: white !important;
 }
 
